@@ -1,0 +1,65 @@
+{
+  "profile": {
+    "name": "Student Name",
+    "email": "student@campus.edu",
+    "university": "Menoufia University"
+  },
+  "courses": [
+    {
+      "id": 1,
+      "name": "Data Structures",
+      "code": "CS210",
+      "instructor": "Dr. Sara Ali",
+      "description": "Arrays, trees, graphs and complexity analysis."
+    },
+    {
+      "id": 2,
+      "name": "Databases",
+      "code": "CS305",
+      "instructor": "Dr. Omar Hassan",
+      "description": "Relational modeling, SQL and normalization."
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Binary tree assignment",
+      "description": "Implement insert, delete and traversals.",
+      "courseId": 1,
+      "dueDate": "2026-12-12",
+      "priority": "High",
+      "status": "In Progress",
+      "updatedAt": "2026-12-08T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Graph algorithms quiz prep",
+      "description": "Review BFS, DFS and Dijkstra.",
+      "courseId": 1,
+      "dueDate": "2026-12-15",
+      "priority": "Medium",
+      "status": "To Do",
+      "updatedAt": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "ER diagram",
+      "description": "Design an ER diagram for a library system.",
+      "courseId": 2,
+      "dueDate": "2026-12-10",
+      "priority": "Medium",
+      "status": "Completed",
+      "updatedAt": "2026-12-15T11:00:15.193Z"
+    },
+    {
+      "id": 4,
+      "title": "SQL",
+      "description": "Joins and subqueries.",
+      "courseId": 2,
+      "dueDate": "2026-12-01",
+      "priority": "Low",
+      "status": "In Progress",
+      "updatedAt": "2026-12-14T13:01:25.247Z"
+    }
+  ]
+}
